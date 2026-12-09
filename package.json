@@ -1,0 +1,14 @@
+{
+  "name": "designorbit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design discovery and creative team showcase built with HTML, CSS, vanilla JavaScript and Express.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
