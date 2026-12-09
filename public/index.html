@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1f1f1">
+  <meta name="description" content="Discover standout digital projects, explore creative teams and connect with designers on DesignOrbit.">
+  <title>DesignOrbit — Explore design here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="backdrop-word" aria-hidden="true">DesignOrbit</div>
+  <div class="ambient-circle circle-left"></div>
+  <div class="ambient-circle circle-right"></div>
+  <div class="ambient-orbit"></div>
+
+  <header class="site-header">
+    <a href="#" class="brand" aria-label="DesignOrbit home"><span class="brand-symbol"><i></i><i></i><i></i></span><span>Design<span>Orbit</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#explore">Explore</a>
+      <a href="#teams">Teams</a>
+      <a href="#popular">Popular Design</a>
+    </nav>
+    <div class="header-right">
+      <span class="online-label"><i></i> Creative community</span>
+      <button class="header-search" id="focusSearch" aria-label="Search projects"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg></button>
+      <button class="profile-mini" id="openProfile"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=85" alt="Vani profile"><span>Vani</span></button>
+    </div>
+  </header>
+
+  <main class="stage" id="explore">
+    <section class="device device-left" aria-label="Featured project">
+      <div class="phone-frame left-frame">
+        <div class="phone-screen project-screen">
+          <div class="phone-status"><span>9:41</span><span class="status-icons">◔ ▮ ▴</span></div>
+          <div class="phone-nav">
+            <button class="phone-back" id="leftBack" aria-label="Back">‹</button>
+            <span>Stock Market App</span>
+            <button class="phone-round heart-control" data-like="stock-market" aria-label="Like Stock Market App">♥</button>
+          </div>
+          <div class="left-project-art" id="leftProjectArt">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=85" alt="Stock market dashboard preview">
+            <span class="creator-chip"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt=""> Md. Ar Rafi <i></i></span>
+            <span class="art-caption">STOCK <b>MARKET</b></span>
+          </div>
+          <div class="mini-project-bottom">
+            <div><span class="eyebrow">FEATURED CASE STUDY</span><h2>Stock Market<br>App Design</h2></div>
+            <p>A smarter way to see the market. Clean data, useful insights and a focused trading experience.</p>
+            <div class="mini-project-meta"><span>UI / UX · SaaS</span><strong>2.4k <small>likes</small></strong></div>
+            <button class="dark-cta" id="leftContact">Get In Touch <span>↗</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="device device-center" aria-label="Explore design dashboard">
+      <div class="phone-frame center-frame">
+        <div class="phone-screen dashboard-screen">
+          <div class="phone-status"><span>9:41</span><span class="status-icons">◔ ▮ ▴</span></div>
+          <div class="dashboard-top">
+            <button class="dot-menu" aria-label="Open menu">⠿</button>
+            <span>Explore Design Here</span>
+            <button class="search-round" id="searchIcon" aria-label="Focus search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg></button>
+          </div>
+
+          <div class="category-pills" role="tablist" aria-label="Project categories">
+            <button class="category-pill active" data-category="All" role="tab" aria-selected="true">All</button>
+            <button class="category-pill" data-category="Best Project" role="tab" aria-selected="false">Best Project</button>
+            <button class="category-pill" data-category="SaaS" role="tab" aria-selected="false">SaaS</button>
+          </div>
+
+          <form class="project-search" id="projectSearch">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="searchInput" type="search" placeholder="Search projects..." aria-label="Search projects">
+            <button type="button" id="clearSearch" aria-label="Clear search">×</button>
+          </form>
+
+          <div class="featured-project" id="featuredProject">
+            <img id="featuredImage" src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=85" alt="Featured stock market project">
+            <div class="featured-gradient"></div>
+            <button class="featured-like" id="featuredLike" aria-label="Like featured project">♡</button>
+            <span class="featured-type">FEATURED / 01</span>
+            <div class="featured-copy"><span id="featuredCreator">MD. AR RAFI · BANGLADESH</span><h1 id="featuredTitle">Stock<br>Market App</h1><div class="featured-bottom"><strong>2k+</strong><span>Tap Love<br>This Project</span><button id="featuredDetails">Explore <b>↗</b></button></div></div>
+          </div>
+
+          <section class="teams-section" id="teams">
+            <div class="section-title"><h2>Top Teams</h2><button id="seeAllTeams">See all <span>›</span></button></div>
+            <div class="team-list" id="teamList">
+              <div class="team-skeleton"></div><div class="team-skeleton"></div>
+            </div>
+          </section>
+
+          <section class="popular-section" id="popular">
+            <div class="section-title"><h2>Popular Design</h2><button id="seeAllProjects">See all <span>›</span></button></div>
+            <div class="popular-grid" id="popularGrid"></div>
+          </section>
+
+          <nav class="phone-tabbar" aria-label="App navigation">
+            <button class="tabbar-item selected" data-tab="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1v-9Z"/></svg><span>Home</span></button>
+            <button class="tabbar-item" data-tab="discover" aria-label="Discover"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg><span>Discover</span></button>
+            <button class="tabbar-item" data-tab="saved" aria-label="Saved"><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-7-4-7 4V3Z"/></svg><span>Saved</span></button>
+            <button class="tabbar-item" data-tab="profile" aria-label="Profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profile</span></button>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="device device-right" aria-label="Creative team profile">
+      <div class="phone-frame right-frame">
+        <div class="phone-screen profile-screen">
+          <div class="phone-status"><span>9:41</span><span class="status-icons">◔ ▮ ▴</span></div>
+          <div class="profile-nav"><button class="phone-back" id="profileBack" aria-label="Back">‹</button><span>Mus mind</span><button class="phone-round more-button" id="profileMore" aria-label="More options">⋮</button></div>
+          <div class="agency-profile" id="agencyProfile">
+            <div class="agency-intro"><div class="agency-name"><h2>Musemind UI/UX Agency <span class="verified">✦</span></h2><p>Crafting Digital Products for Startup, Specializing SaaS 🚀</p><div class="agency-stats"><span>5,672 followers</span><span>273 following</span><span>20,453 likes</span></div></div><div class="agency-logo"><span>M</span><i>Musemind</i></div></div>
+            <div class="agency-actions"><button class="contact-button" id="contactAgency">Get In Touch</button><button class="follow-button" id="followAgency">Follow</button></div>
+          </div>
+          <div class="agency-projects" id="agencyProjects">
+            <div class="agency-skeleton"></div><div class="agency-skeleton"></div><div class="agency-skeleton"></div><div class="agency-skeleton"></div>
+          </div>
+          <div class="profile-footer"><span>DESIGN THAT MOVES YOU</span><strong>MORE FROM MUSEMIND ↗</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© 2026 DESIGNORBIT</span><span>Made for people who make things.</span><a href="#explore">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="contactModal" hidden>
+    <section class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+      <div class="modal-head"><div><span class="eyebrow">LET'S MAKE SOMETHING GREAT</span><h2 id="contactTitle">Get in touch</h2></div><button class="modal-close" id="closeContact" aria-label="Close">×</button></div>
+      <p class="modal-copy">Send a note to the creative team. We'll keep your request here as a demo.</p>
+      <form id="contactForm">
+        <input type="hidden" name="teamId" id="contactTeam" value="musemind">
+        <label>Your name<input type="text" name="name" placeholder="Your name" required minlength="2"></label>
+        <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+        <label>Project details<textarea name="message" rows="4" placeholder="Tell us a little about your project..." required minlength="10"></textarea></label>
+        <button class="send-button" type="submit">Send message <span>↗</span></button>
+        <p class="form-feedback" id="contactFeedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
